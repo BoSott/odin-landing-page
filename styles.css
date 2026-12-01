@@ -1,0 +1,101 @@
+body {
+  font-family: Roboto, sans-serif;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1024px;
+}
+
+header {
+  display: flex;
+  background-color: #1f2937;
+  margin: 0;
+  justify-content: center;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0 100px 0;
+}
+
+.logo {
+  font-size: 24px;
+  color: #f9faf8;
+  margin: 0;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 16px;
+}
+
+a,
+.sub-text {
+  color: #e5e7eb;
+  font-size: 18px;
+}
+
+a {
+  text-decoration: none;
+}
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1f2937;
+}
+
+.hero-section .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+}
+
+.hero-section .container div {
+  flex: 1;
+}
+
+.sub-text {
+  flex-basis: 50px;
+}
+
+h1 {
+  font-size: 48px;
+  color: #f9faf8;
+  margin: 0;
+}
+
+button {
+  cursor: pointer;
+  padding: 5px 24px;
+  border-radius: 8px;
+  margin: 0px 4px;
+}
+
+button.sign-up {
+  background: royalblue;
+  border: 1px solid royalblue;
+  color: white;
+}
+
+h2 {
+  font-size: 36px;
+  margin: 0;
+  color: #1f2937;
+  font-weight: 900;
+}
+
+footer {
+  background-color: #1f2937;
+  color: #f9faf8;
+}
