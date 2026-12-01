@@ -1,12 +1,19 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
   font-family: Roboto, sans-serif;
-  height: 100vh;
   margin: 0;
 }
 
 .container {
   width: 100%;
   max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 24px;
 }
 
 header {
@@ -20,13 +27,14 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin: 20px 0 100px 0;
+  margin: 20px 0 0 0;
 }
 
 .logo {
   font-size: 24px;
   color: #f9faf8;
   margin: 0;
+  font-weight: bold;
 }
 
 ul {
@@ -48,21 +56,18 @@ a {
 }
 
 .hero-section {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  padding-top: 100px;
   background-color: #1f2937;
 }
 
 .hero-section .container {
   display: flex;
-  justify-content: center;
   align-items: center;
   flex-wrap: wrap;
 }
 
-.hero-section .container div {
-  flex: 1;
+.hero-section > .container > div {
+  flex: 1 1 300px;
 }
 
 h1 {
@@ -73,6 +78,7 @@ h1 {
 
 button {
   cursor: pointer;
+  font: inherit;
   padding: 5px 24px;
   border-radius: 8px;
   margin: 0px 4px;
@@ -85,18 +91,14 @@ button.sign-up {
 }
 
 h2 {
-  display: flex;
-  justify-content: center;
+  text-align: center;
   font-size: 36px;
-  margin: 100 0;
+  margin: 50px 0;
   color: #1f2937;
   font-weight: 900;
 }
 
 .second-section {
-  display: flex;
-  justify-content: center;
-  flex: 1;
   text-align: center;
 }
 
@@ -122,15 +124,15 @@ h2 {
 }
 
 .third-section {
-  display: flex;
-  justify-content: center;
-  flex: 1;
   background-color: #e5e7eb;
 }
 
 .third-section .container {
-  width: 40%;
+  max-width: 800px;
   padding: 100px 0;
+}
+blockquote {
+  margin: 0;
 }
 
 .quote {
@@ -142,24 +144,16 @@ h2 {
 }
 
 .author {
-  display: flex;
-  justify-content: end;
+  display: block;
+  text-align: right;
+  font-style: normal;
   font-weight: 800;
-  margin: 0;
   font-size: 16px;
 }
 
-.fourth-section {
-  display: flex;
-  justify-content: center;
-  flex: 1;
-  align-items: center;
-}
-
 .fourth-section .container {
-  margin: 100px 0px;
-  padding: 40px 0;
-  display: flex;
+  margin: 100px auto;
+  padding: 40px 100px;
   display: flex;
   justify-content: space-around;
   align-items: center;
@@ -168,14 +162,15 @@ h2 {
   border-radius: 15px;
 }
 
-.fourth-section .call-to-action {
+.call-to-action {
   display: flex;
   flex-direction: column;
 }
 
-.call-to-action.sub-text {
+h3.sub-text {
   font-weight: 600;
   font-size: 24px;
+  margin: 0 0 5px 0;
 }
 
 button.sign-up-full {
